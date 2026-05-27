@@ -1,0 +1,12 @@
+version: '3.8'
+
+name: mi-super-intranet  # <--- Aquí tú eliges el nombre que quieras
+
+services:
+  servidor_web:
+    image: php:8.2-apache
+    container_name: mi_web_intranet
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html
